@@ -1,0 +1,4 @@
+cv_extracted/
+node_modules/
+*.docx
+.claude/
